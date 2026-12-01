@@ -1,33 +1,33 @@
 {
-  "equity": 179.47557823586837,
+  "equity": 184.80422802918864,
   "open_trades": [
     {
-      "trade_id": "4820898bd76f",
+      "trade_id": "66d4b82bf723",
       "strategy": "reversion_bb",
       "symbol": "BTCUSDT",
-      "side": "short",
-      "entry_time": "2026-11-05T00:00:00+00:00",
-      "entry_price": 80527.001378,
-      "size": 0.00030790533490106025,
-      "stop": 83510.55159899843,
+      "side": "long",
+      "entry_time": "2026-11-30T20:00:00+00:00",
+      "entry_price": 59624.682552,
+      "size": 0.00027817861195988545,
+      "stop": 56291.077094057575,
       "confidence": 0.5,
-      "initial_stop": 83510.55159899843,
+      "initial_stop": 56291.077094057575,
       "portfolio": "paper",
       "shadow": false,
       "features": {
-        "rsi": 66.5,
-        "adx": 23.36,
-        "atr": 989.15,
-        "close": 80543.11,
-        "bb_mid": 78125.55,
-        "band_width_atr": 5.17
+        "rsi": 48.9,
+        "adx": 20.07,
+        "atr": 1107.23,
+        "close": 59612.76,
+        "bb_mid": 59575.27,
+        "band_width_atr": 1.97
       },
       "regime": "",
       "exit_time": null,
       "exit_price": null,
       "exit_reason": "",
-      "fees": 0.013637081330329178,
-      "slippage": 0.004959930651704508
+      "fees": 0.009122471286975289,
+      "slippage": 0.003316598966378543
     }
   ],
   "closed_trades": [
@@ -736,11 +736,69 @@
       "exit_reason": "stop",
       "fees": 0.08598100029922015,
       "slippage": 0.0312657821852736
+    },
+    {
+      "trade_id": "4198bb6e1b91",
+      "strategy": "trend_ema",
+      "symbol": "BTCUSDT",
+      "side": "long",
+      "entry_time": "2026-12-01T00:00:00+00:00",
+      "entry_price": 59559.289476,
+      "size": 0.0015767617399615468,
+      "stop": 58978.252865293376,
+      "confidence": 0.5,
+      "initial_stop": 58978.252865293376,
+      "portfolio": "paper",
+      "shadow": false,
+      "features": {
+        "adx": 32.21,
+        "atr": 284.56,
+        "spread_atr": 0.023,
+        "close": 59547.38,
+        "adx_slope": 9.935,
+        "dist_long_atr": 0.251,
+        "atr_rel": 1.341,
+        "trend_align": 1.0
+      },
+      "regime": "",
+      "exit_time": "2026-11-30T20:00:00+00:00",
+      "exit_price": 58966.45721472032,
+      "exit_reason": "stop",
+      "fees": 0.10278777442026596,
+      "slippage": 0.037377336621339165
+    },
+    {
+      "trade_id": "4820898bd76f",
+      "strategy": "reversion_bb",
+      "symbol": "BTCUSDT",
+      "side": "short",
+      "entry_time": "2026-11-05T00:00:00+00:00",
+      "entry_price": 80527.001378,
+      "size": 0.00030790533490106025,
+      "stop": 83510.55159899843,
+      "confidence": 0.5,
+      "initial_stop": 83510.55159899843,
+      "portfolio": "paper",
+      "shadow": false,
+      "features": {
+        "rsi": 66.5,
+        "adx": 23.36,
+        "atr": 989.15,
+        "close": 80543.11,
+        "bb_mid": 78125.55,
+        "band_width_atr": 5.17
+      },
+      "regime": "",
+      "exit_time": "2026-11-30T20:00:00+00:00",
+      "exit_price": 59624.682552,
+      "exit_reason": "signal",
+      "fees": 0.023734398147577808,
+      "slippage": 0.008630948018138691
     }
   ],
   "last_candle": {
-    "15m": "2026-11-30T22:45:00+00:00",
-    "4h": "2026-11-30T16:00:00+00:00"
+    "15m": "2026-12-01T11:15:00+00:00",
+    "4h": "2026-12-01T04:00:00+00:00"
   },
   "equity_curve": [
     [
@@ -838,12 +896,20 @@
     [
       "2026-11-27T04:00:00+00:00",
       179.47557823586837
+    ],
+    [
+      "2026-11-30T20:00:00+00:00",
+      178.4006578970261
+    ],
+    [
+      "2026-11-30T20:00:00+00:00",
+      184.80422802918864
     ]
   ],
   "started_at": "2026-09-07T19:16:36.592863+00:00",
-  "updated_at": "2026-11-30T23:01:54.079460+00:00",
+  "updated_at": "2026-12-01T11:44:47.453903+00:00",
   "bars_seen": {
-    "15m": 8079,
-    "4h": 505
+    "15m": 8129,
+    "4h": 508
   }
 }
