@@ -1,35 +1,6 @@
 {
-  "equity": 186.94451124314756,
-  "open_trades": [
-    {
-      "trade_id": "d5948ab06e99",
-      "strategy": "reversion_bb",
-      "symbol": "BTCUSDT",
-      "side": "long",
-      "entry_time": "2026-12-03T12:00:00+00:00",
-      "entry_price": 54693.076428,
-      "size": 0.00019800593367148796,
-      "stop": 49961.46047851385,
-      "confidence": 0.5,
-      "initial_stop": 49961.46047851385,
-      "portfolio": "paper",
-      "shadow": false,
-      "features": {
-        "rsi": 33.4,
-        "adx": 24.02,
-        "atr": 1573.56,
-        "close": 54682.14,
-        "bb_mid": 59057.26,
-        "band_width_atr": 5.6
-      },
-      "regime": "",
-      "exit_time": null,
-      "exit_price": null,
-      "exit_reason": "",
-      "fees": 0.005956254514920704,
-      "slippage": 0.0021654776371711794
-    }
-  ],
+  "equity": 185.99010453298763,
+  "open_trades": [],
   "closed_trades": [
     {
       "trade_id": "f96b806c78d2",
@@ -850,11 +821,39 @@
       "exit_reason": "signal",
       "fees": 0.01810715231956342,
       "slippage": 0.006584491330091021
+    },
+    {
+      "trade_id": "d5948ab06e99",
+      "strategy": "reversion_bb",
+      "symbol": "BTCUSDT",
+      "side": "long",
+      "entry_time": "2026-12-03T12:00:00+00:00",
+      "entry_price": 54693.076428,
+      "size": 0.00019800593367148796,
+      "stop": 49961.46047851385,
+      "confidence": 0.5,
+      "initial_stop": 49961.46047851385,
+      "portfolio": "paper",
+      "shadow": false,
+      "features": {
+        "rsi": 33.4,
+        "adx": 24.02,
+        "atr": 1573.56,
+        "close": 54682.14,
+        "bb_mid": 59057.26,
+        "band_width_atr": 5.6
+      },
+      "regime": "",
+      "exit_time": "2026-12-04T18:00:00+00:00",
+      "exit_price": 49951.46818641815,
+      "exit_reason": "stop",
+      "fees": 0.011396132418003049,
+      "slippage": 0.004144010763099141
     }
   ],
   "last_candle": {
-    "15m": "2026-12-04T16:00:00+00:00",
-    "4h": "2026-12-04T12:00:00+00:00"
+    "15m": "2026-12-04T23:00:00+00:00",
+    "4h": "2026-12-04T16:00:00+00:00"
   },
   "equity_curve": [
     [
@@ -968,12 +967,16 @@
     [
       "2026-12-03T12:00:00+00:00",
       186.94451124314756
+    ],
+    [
+      "2026-12-04T18:00:00+00:00",
+      185.99010453298763
     ]
   ],
   "started_at": "2026-09-07T19:16:36.592863+00:00",
-  "updated_at": "2026-12-04T16:16:44.739657+00:00",
+  "updated_at": "2026-12-04T23:24:37.570376+00:00",
   "bars_seen": {
-    "15m": 8436,
-    "4h": 528
+    "15m": 8464,
+    "4h": 529
   }
 }
