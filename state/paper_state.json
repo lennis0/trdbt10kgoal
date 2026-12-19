@@ -1,33 +1,33 @@
 {
-  "equity": 177.59196063630932,
+  "equity": 178.12403150895787,
   "open_trades": [
     {
-      "trade_id": "edf8828b84ee",
+      "trade_id": "80f221af88e7",
       "strategy": "reversion_bb",
       "symbol": "BTCUSDT",
-      "side": "long",
-      "entry_time": "2026-12-15T08:00:00+00:00",
-      "entry_price": 45358.549896000004,
-      "size": 0.0002967358428886717,
-      "stop": 42322.56406617229,
+      "side": "short",
+      "entry_time": "2026-12-19T08:00:00+00:00",
+      "entry_price": 47221.063898,
+      "size": 0.0002841079635793875,
+      "stop": 50365.3047671869,
       "confidence": 0.5,
-      "initial_stop": 42322.56406617229,
+      "initial_stop": 50365.3047671869,
       "portfolio": "paper",
       "shadow": false,
       "features": {
-        "rsi": 38.5,
-        "adx": 22.56,
-        "atr": 1008.97,
-        "close": 45349.48,
-        "bb_mid": 47111.26,
-        "band_width_atr": 4.54
+        "rsi": 61.9,
+        "adx": 19.71,
+        "atr": 1044.93,
+        "close": 47230.51,
+        "bb_mid": 45199.75,
+        "band_width_atr": 4.36
       },
       "regime": "",
       "exit_time": null,
       "exit_price": null,
       "exit_reason": "",
-      "fees": 0.007402729144578589,
-      "slippage": 0.002691363234472853
+      "fees": 0.007378734166162102,
+      "slippage": 0.0026837128029836626
     }
   ],
   "closed_trades": [
@@ -1118,11 +1118,39 @@
       "exit_reason": "stop",
       "fees": 0.061922454868374784,
       "slippage": 0.022517220597391203
+    },
+    {
+      "trade_id": "edf8828b84ee",
+      "strategy": "reversion_bb",
+      "symbol": "BTCUSDT",
+      "side": "long",
+      "entry_time": "2026-12-15T08:00:00+00:00",
+      "entry_price": 45358.549896000004,
+      "size": 0.0002967358428886717,
+      "stop": 42322.56406617229,
+      "confidence": 0.5,
+      "initial_stop": 42322.56406617229,
+      "portfolio": "paper",
+      "shadow": false,
+      "features": {
+        "rsi": 38.5,
+        "adx": 22.56,
+        "atr": 1008.97,
+        "close": 45349.48,
+        "bb_mid": 47111.26,
+        "band_width_atr": 4.54
+      },
+      "regime": "",
+      "exit_time": "2026-12-19T08:00:00+00:00",
+      "exit_price": 47221.063898,
+      "exit_reason": "signal",
+      "fees": 0.01510942935340866,
+      "slippage": 0.005494360273455725
     }
   ],
   "last_candle": {
-    "15m": "2026-12-19T06:30:00+00:00",
-    "4h": "2026-12-19T00:00:00+00:00"
+    "15m": "2026-12-19T12:30:00+00:00",
+    "4h": "2026-12-19T08:00:00+00:00"
   },
   "equity_curve": [
     [
@@ -1272,12 +1300,16 @@
     [
       "2026-12-18T12:00:00+00:00",
       177.59196063630932
+    ],
+    [
+      "2026-12-19T08:00:00+00:00",
+      178.12403150895787
     ]
   ],
   "started_at": "2026-09-07T19:16:36.592863+00:00",
-  "updated_at": "2026-12-19T06:48:20.496306+00:00",
+  "updated_at": "2026-12-19T12:54:08.168229+00:00",
   "bars_seen": {
-    "15m": 9838,
-    "4h": 615
+    "15m": 9862,
+    "4h": 617
   }
 }
